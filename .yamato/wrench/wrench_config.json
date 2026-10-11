@@ -21,15 +21,12 @@
       },
       "InternalOnly": false,
       "NeverPublish": false,
-      "MaxEditorVersion": "",
+      "MaxEditorVersion": "6000.6",
       "coverageEnabled": true,
       "coverageCommands": [
         "generateAdditionalMetrics;generateHtmlReport;assemblyFilters:ASSEMBLY_NAME;"
       ],
       "dependantsToIgnoreInPreviewApv": {
-        "6000.5": [
-          "com.unity.charactercontroller"
-        ],
         "6000.6": [
           "com.unity.charactercontroller"
         ],
@@ -37,31 +34,6 @@
           "com.unity.charactercontroller"
         ]
       },
-      "postPackCommands": []
-    },
-    "com.unity.package-manager-doctools": {
-      "directory": "Packages/com.unity.package-manager-doctools/",
-      "prePackCommands": [],
-      "preTestCommands": {
-        "MacOs13": [],
-        "MacOs13Arm": [],
-        "Ubuntu1804": [],
-        "Ubuntu2004": [],
-        "Ubuntu2204": [],
-        "Win10": [],
-        "Win10GPU": [],
-        "Win11": [],
-        "Win11Arm": [],
-        "Win11GPU": []
-      },
-      "InternalOnly": false,
-      "NeverPublish": false,
-      "MaxEditorVersion": "",
-      "coverageEnabled": false,
-      "coverageCommands": [
-        "generateAdditionalMetrics;generateHtmlReport;assemblyFilters:ASSEMBLY_NAME;"
-      ],
-      "dependantsToIgnoreInPreviewApv": {},
       "postPackCommands": []
     }
   },
@@ -77,7 +49,7 @@
   },
   "publishing_job": ".yamato/wrench/promotion-jobs.yml#publish_inputsystem",
   "branch_pattern": "ReleaseSlash",
-  "wrench_version": "3.2.1.0",
+  "wrench_version": "3.13.1.0",
   "pvp_exemption_path": ".yamato/wrench/pvp-exemptions.json",
   "cs_project_path": "Tools/CI/InputSystem.Cookbook.csproj"
 }
